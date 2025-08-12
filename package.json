@@ -1,0 +1,22 @@
+{
+  "name": "vercel-instance-scaling",
+  "version": "1.0.0",
+  "description": "Vercel serverless functions for instance scaling demo",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fzzzn/vercel-instance-scaling.git"
+  },
+  "keywords": ["vercel", "serverless", "api"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/fzzzn/vercel-instance-scaling/issues"
+  },
+  "homepage": "https://github.com/fzzzn/vercel-instance-scaling#readme"
+}
